@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "macecrystal",
+	"version": "${version}",
+	"name": "MaceCrystal Optimizer",
+	"description": "Client-side crystal, wind charge self-boost, mace, and spear combo prediction for high-ping PvP.",
+	"authors": [
+		"MaceCrystal Contributors"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"io.macecrystal.MaceCrystalMod"
+		]
+	},
+	"mixins": [
+		{
+			"config": "macecrystal.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": ">=26.1 <=26.4",
+		"java": ">=25"
+	},
+	"suggests": {
+		"fabric-api": "*"
+	}
+}
